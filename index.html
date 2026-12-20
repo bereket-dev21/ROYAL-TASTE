@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ROYAL TASTE - Experience authentic Ethiopian traditional cuisine.">
+    <title>ROYAL TASTE | Ethiopian Restaurant</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <a href="#home" class="logo">
+            <span class="logo-icon">R</span>
+            <span>ROYAL <strong>TASTE</strong></span>
+        </a>
+
+        <nav class="navbar" id="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+            <button class="cart-button" id="cartButton" aria-label="Shopping cart">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span id="cartCount">0</span>
+            </button>
+
+            <a href="#menu" class="gold-button header-order">Order Now</a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <span class="subtitle">
+                <i class="fa-solid fa-star"></i>
+                AUTHENTIC ETHIOPIAN CUISINE
+                <i class="fa-solid fa-star"></i>
+            </span>
+
+            <h1>
+                The Royal Taste<br>
+                <span>of Ethiopia</span>
+            </h1>
+
+            <p>
+                Discover the authentic flavors of Ethiopian tradition.
+                Every meal tells a story, every bite creates a memory.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#menu" class="gold-button">Explore Our Menu</a>
+                <a href="#about" class="outline-button">Discover More</a>
+            </div>
+
+            <div class="hero-note">
+                <span></span>
+                TRADITION • CULTURE • FLAVOR
+                <span></span>
+            </div>
+        </div>
+
+        <div class="hero-scroll">
+            <i class="fa-solid fa-arrow-down"></i>
+            <span>SCROLL TO EXPLORE</span>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about section-padding" id="about">
+        <div class="section-heading">
+            <span class="section-subtitle">OUR STORY</span>
+            <h2>Welcome to <span>Royal Taste</span></h2>
+            <p>Where Ethiopian tradition meets royal dining.</p>
+        </div>
+
+        <div class="about-content">
+            <div class="about-image">
+                <img
+                    src="https://images.unsplash.com/photo-1547592180-85f173990554?w=900"
+                    alt="Traditional food presentation"
+                >
+                <div class="experience-box">
+                    <strong>100%</strong>
+                    <span>ETHIOPIAN<br>TRADITION</span>
+                </div>
+            </div>
+
+            <div class="about-text">
+                <span class="section-subtitle">A TASTE OF HERITAGE</span>
+                <h2>Tradition Served With Elegance</h2>
+
+                <p>
+                    At Royal Taste, we celebrate the rich culinary heritage
+                    of Ethiopia through authentic recipes, traditional
+                    ingredients and unforgettable dining experiences.
+                </p>
+
+                <p>
+                    From delicious Doro Wot to traditional Beyaynet,
+                    experience the true taste of Ethiopian hospitality.
+                </p>
+
+                <a href="#menu" class="gold-button">Discover Our Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- MENU SECTION -->
+    <section class="menu-section section-padding" id="menu">
+        <div class="section-heading">
+            <span class="section-subtitle">OUR SPECIALTIES</span>
+            <h2>Our Royal <span>Menu</span></h2>
+            <p>Authentic Ethiopian flavors made with love.</p>
+        </div>
+
+        <div class="menu-filters">
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="wot">Wot</button>
+            <button class="filter-btn" data-category="vegetarian">Vegetarian</button>
+            <button class="filter-btn" data-category="special">Special</button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid"></div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact section-padding" id="contact">
+        <div class="section-heading">
+            <span class="section-subtitle">GET IN TOUCH</span>
+            <h2>Visit <span>Royal Taste</span></h2>
+            <p>We look forward to welcoming you.</p>
+        </div>
+
+        <div class="contact-content">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <h3>Our Location</h3>
+                        <p>Ethiopia</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <div>
+                        <h3>Phone Number</h3>
+                        <p>+251 900 000 000</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fa-solid fa-clock"></i>
+                    <div>
+                        <h3>Opening Hours</h3>
+                        <p>Daily: 8:00 AM – 10:00 PM</p>
+                    </div>
+                </div>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+                <input type="text" id="contactName" placeholder="Your Name" required>
+                <input type="email" id="contactEmail" placeholder="Your Email" required>
+                <textarea id="contactMessage" placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit" class="gold-button">Send Message</button>
+                <p id="contactStatus" aria-live="polite"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <a href="#home" class="logo">
+            <span class="logo-icon">R</span>
+            <span>ROYAL <strong>TASTE</strong></span>
+        </a>
+
+        <p>© 2026 ROYAL TASTE. All Rights Reserved.</p>
+
+        <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+    </footer>
+
+    <!-- SHOPPING CART -->
+    <div class="cart-overlay" id="cartOverlay">
+        <div class="cart-panel">
+            <div class="cart-header">
+                <h2>Your Cart</h2>
+                <button id="closeCart" aria-label="Close cart">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <div class="cart-items" id="cartItems"></div>
+
+            <div class="cart-footer">
+                <h3>Total: <span id="cartTotal">0 ETB</span></h3>
+                <button class="gold-button" id="checkoutButton">
+                    Proceed to Checkout
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
